@@ -1,0 +1,1 @@
+This app will eventually be a rubiks cube app to help learn to solve the cube. Currently, I am trying to find a tool that helps learn to solve the cube faster with custom algorithms and recommended algorithms to improve on. Right now, a solution I want is not out there so I want to create one while learning and re-enforcing the ideas in coding that I want to know without AI.
